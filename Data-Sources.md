@@ -1,0 +1,11 @@
+#### Data Sources
+- PEPFAR ICPI Fact View PSNU dataset FY16Q4
+  - FY16 retention [TX_RET (Total Numerator), TX_RET(Total Denonimator)]
+  - FY16 PSNU prioritization level [fy16snuprioritization]
+- PEPFAR FY16 EA Data Navigation Tool
+  - CBCTS expeditures spent on (1) Linkage [CBCTS_LNKG_EXP] and (2) Retention & Adherence [CBCTS_RTNADHR_EXP]
+  - FBCTS expeditures [FBCTS_LOADED_TOT]
+- SPECTRUM
+  - PLHIV/number on treatment estimates
+- 2008 Botswana AIDS Impact Survey III
+  - see potential data
