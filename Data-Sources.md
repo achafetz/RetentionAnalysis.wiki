@@ -8,4 +8,4 @@
 - SPECTRUM
   - PLHIV/number on treatment estimates
 - 2008 Botswana AIDS Impact Survey III
-  - see potential data
+  - [see potential data] (https://github.com/achafetz/RetentionAnalysis/wiki/2008-Botswana-AIDS-Impact-Survey-III-Data)
