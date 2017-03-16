@@ -6,7 +6,7 @@ The most recent DHS survey for Botswana was conducted in 1988. The most recent (
     - mean years of schooling
 - Table 11a. Distribution of population 12 years and over by type of economic activity in the past 7 days
     - unemployment rate
--Table 60. Distribution of households by main source of energy for cooking
+- Table 60. Distribution of households by main source of energy for cooking
     - wealth proxy
 - Table 61. Percentage distribution of households by access to media
     - HH connectedness & wealth proxy
