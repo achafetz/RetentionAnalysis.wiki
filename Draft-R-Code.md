@@ -33,25 +33,6 @@ Merge & Analyze
 
 
 ### Notes
-[dyplr cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
-
-initial code:
-~~~~
-setwd("/Users/Aaron/Desktop/RetentionAnalysis/Data/")
-aisdata <- read.csv("BWA AIS relevant data.csv", header=TRUE, sep=",")
-crosswalk <- read.csv("District Crosswalk.csv", header = TRUE, sep = ",")
-
-#rename for merge
-names(aisdata)[1] <- "ais_districts"
-
-library("tidyverse")
-
-aisdata <- dplyr::full_join(aisdata, crosswalk, by = "ais_districts")
-
-new <- dplyr::summarise_each(aisdata, funs(sum))
-
-aisdata %>%
-    group_by(district) %>%
-    summarise_each(funs(toString))
-~~~~
+- [dplyr cheat sheet](https://www.rstudio.com/wp-content/uploads/2015/02/data-wrangling-cheatsheet.pdf)
+- [initial R script](https://github.com/achafetz/RetentionAnalysis/tree/master/DoFiles)
  
