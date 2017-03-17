@@ -1,8 +1,10 @@
 ### Psuedo coding for R analysis
 
+District Names Crosswalk
+- import district crosswalk file
+
 AIS data
 - import AIS data
-- import district crosswalk file & merge
 - merge AIS with district names [(due to mismatch)](https://github.com/achafetz/RetentionAnalysis/wiki/Botswana-Districts) 
 - aggregate data to district level
 - recreate percent variable for aggregated districts
