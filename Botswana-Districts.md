@@ -1,7 +1,7 @@
 ## Botswana FY16 Country Operation Plan Prioritization Map
 ![Botswana Prioritizations](https://github.com/achafetz/RetentionAnalysis/blob/master/Documents/FY16COPBotswanaPrioritizations.PNG)
 
-[Source] (https://www.pepfar.gov/documents/organization/257359.pdf)
+[Source](https://www.pepfar.gov/documents/organization/257359.pdf)
 
 ## Crosswalk of districts names from the various data Sources
 
